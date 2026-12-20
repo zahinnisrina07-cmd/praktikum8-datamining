@@ -1,0 +1,20 @@
+LAPORAN KESIMPULAN PRAKTIKUM 8
+1. Jumlah baris & kolom data bersih: 50688 baris, 19 kolom
+2. Jumlah klaster K-Means: 2
+3. Apriori vs FP-Growth:
+   Apriori: 196 itemset, 126 aturan
+   FP-Growth: 196 itemset, 126 aturan
+   Sama: Ya
+4. 3 aturan asosiasi terkuat:
+  ipk=Rendah, sosmed=Tinggi -> status=Terlambat, stres=Tinggi (lift=2.97)
+  status=Terlambat, stres=Tinggi -> ipk=Rendah, sosmed=Tinggi (lift=2.97)
+  ipk=Rendah, stres=Tinggi -> sosmed=Tinggi, status=Terlambat (lift=2.95)
+5. Akurasi prediksi:
+   IPK: MAE=0.2289, RMSE=0.3003, R2=0.8074
+   Lama studi: MAE=0.3257, RMSE=0.4293, R2=0.7768
+6. Fitur paling berpengaruh: jamsosmedper_hari, jambelajarper_hari, ipksmtlalu
+7. Kesimpulan perilaku: kehadiran tinggi, belajar rutin, sosmed terkendali, tidur dan stres cukup mendukung IPK lebih tinggi dan studi lebih cepat.
+8. Skenario uji:
+  Disiplin: IPK=3.96, lama studi=3.50 tahun
+  Candu sosmed: IPK=1.10, lama studi=5.97 tahun
+  Umum/rata-rata: IPK=2.96, lama studi=4.54 tahun
